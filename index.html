@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Para mi Amuuuur ❤️</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="hearts-container"></div>
+
+  <div class="container">
+    <!-- Pantalla inicial -->
+    <section id="start" class="section active">
+      <div class="start-box">
+        <h1 class="start-msg">mira amorcitoooo para ti con cariño de tu noviecito jsjs ❤️</h1>
+        <button class="start-btn" onclick="startExperience()">Continuar 💕</button>
+      </div>
+    </section>
+
+    <!-- Saludo con corazón + complemento -->
+    <section id="intro" class="section">
+      <div class="big-heart"></div>
+      <h1 class="typing">Hola cielito, soy yo José jsjs quisiera decirle una cosa a mi amuuuur</h1>
+      <p style="font-family:'Dancing Script'; font-size:2em; color:#ff69b4; margin:20px 0; text-shadow:0 0 10px #fff;">Una cosa muy especial para mi futura esposa ❤️</p>
+      
+      <!-- Texto modificado -->
+      <p style="font-family:'Dancing Script'; font-size:2.4em; color:#ff1493; margin:30px 0; text-shadow:0 0 15px #fff; font-weight:bold;">
+        Un pequeño regalo para mi mujer 💍
+      </p>
+      
+      <button class="next-btn" onclick="nextSection('intro', 'question')">Continuar 💕</button>
+    </section>
+
+    <!-- Pregunta -->
+    <section id="question" class="section">
+      <h2 id="pregunta-texto">¿Tú me amas, amur? 🥺❤️</h2>
+      <div class="buttons">
+        <button id="yesBtn" class="yes">SÍIIII 💖</button>
+        <button id="noBtn" class="no">No... 😔</button>
+      </div>
+      <p id="sabias" style="display:none; font-size:2.5em; color:#ff69b4;">Ya sabía amor, siempre lo supe 😉✨</p>
+    </section>
+
+    <!-- Carta -->
+    <section id="carta-section" class="section">
+      <div class="envelope" id="envelope">
+        <div class="ribbon-text">Tócame primero 💋</div>
+        <div class="ribbon" onclick="pullRibbon()"></div>
+        <div class="letter" id="letter">
+          <div class="letter-content">
+            <h2>Para mi querida y amada reina, mi cielito ❤️</h2>
+            <div id="carta-texto">
+              <!-- Texto modificado -->
+              <p style="color:#ff69b4; font-size:1.6em; font-weight:bold; text-align:center; margin-bottom:30px;">
+                Cuando acabes de leer la carta sigue bajando jsjs
+              </p>
+              
+              <p>Mi amor, es mi primera vez haciendo esto, ay amuuuur, te digo algo? Jsjsjs 😅❤️</p>
+              <p>Amur desde q te conocí en mi vida no sabia quien eras, pero fue poco a poco donde te fui conociendo. Con el pasar del tiempo supe que la única persona q yo quiero en toda mi vida eras tú 💕</p>
+              <p>No me importa nadie más q tú, quiero hacerte feliz, quiero casarme contigo, quiero que tengamos hijos, una casa un hogar y estar juntos para toda la eternidad en esta y todas las vidas que nos veamos 🥹✨</p>
+              <p>Cielito me gustas mucho y me gustas de verdad, te amo y te amo tanto q sería capaz de hacer mil cosas y media por ti. Hago todo lo q me pidas y tenerte todos los días de mi vida a mi lado solo me provoca felicidad y alegría mi amor 😍</p>
+              <p>Gracias por aparecer en mi vida, por amarme, por valorarme y por hacerme sentir querido mi amuuuur. Ojalá tengamos muchos momentos juntos, tal vez no todos sean buenos, tal vez hayan peleas pero es en los malos momentos donde nos probaremos y sabremos que haría el uno por el otro cariño para luego estar juntos y ser más felices q nunca jsjs ❤️</p>
+              <p>Ay bb, te amo por hacerme feliz, siento q cada vez q me dices q me amas esa parte de mi se pone más feliz que nunca, y sabe perfectamente que te quiere por toda la vida jsjsjsjs 🥰</p>
+              <p>Amur extraño verte y tenerte a mi lado y ojalá el siguiente San Valentín nos veamos todo el día y la pasamos así bien chalita, aunque tal vez hagamos "eso" jsjsjsjs ay mi amor tú sabes a q me refiero 😉😏</p>
+              <p>Ay linda de verdad muchas gracias por ser tú quien este a mí lado y pos nada mi cielito jsjsjsjs. Recuerda una cosa mi amor yo José prometo amarte y quererte para toda nuestra vida y el día q ponga un anillo en tu dedo será el día donde estaremos totalmente juntos tanto alma y cuerpo 🥹💍</p>
+              <p>Y pos bb te amo jsjs, ti amuuuuuu amuuuur ni bien t vea t lleo de besitos cariño, ti amuuuuuu ❤️❤️❤️</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="next-btn" id="toGallery" style="display:none; margin-top:100px;" onclick="nextSection('carta-section', 'gallery')">Fotos de tu, yo y nosotros jsjs 📸</button>
+    </section>
+
+    <!-- Galería -->
+    <section id="gallery" class="section">
+      <h2>Fotos de tu, yo y nosotros jsjs 💞</h2>
+      <div class="gallery">
+        <div class="polaroid"><img src="https://i.postimg.cc/JzL1LBMH/IMG-20260212-190739.jpg" alt="Recuerdo 1"><p>❤️</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/fR2gv6HK/IMG-20260111-WA0009.jpg" alt="Recuerdo 2"><p>💕</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/Vv87616t/IMG-20260208-WA0092.jpg" alt="Recuerdo 3"><p>✨</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/CxQm8b5g/IMG-20251103-WA0014(1).jpg" alt="Recuerdo 4"><p>😍</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/KzXfqFtd/IMG-20260202-WA0067.jpg" alt="Recuerdo 5"><p>🥰</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/VLsRHK0K/IMG-20260111-WA0107.jpg" alt="Recuerdo 6"><p>💖</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/4xm1Xn5V/IMG-20260124-WA0018.jpg" alt="Recuerdo 7"><p>🌹</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/sXRPPmRb/IMG-20251214-WA0136.jpg" alt="Recuerdo 8"><p>😘</p></div>
+        <div class="polaroid"><img src="https://i.postimg.cc/GtLkVptF/IMG-20251228-WA0032.jpg" alt="Recuerdo 9"><p>❤️</p></div>
+      </div>
+      <p class="recuerdos-text">Mi amor pasamos muchos momentos lindos y felices, inolvidables jsjsjsjs, por ejemplo te acuerdas aquella lluvia en la q casi morimos :v, que chala che jsjsjsjs ojalá la volvamos a vivir 😶, o también todas las cosas que hiciste por mi y yo por ti bb ayyy como te amooo, o las veces q me escapaba de casa por ti jsjsjsjs cariño jamás me arrepentire de todo eso que hice, y haré mucho más por ti, porque? te preguntaras, fácil, por q eres tú y se bien q tú mi amuuuur eres eso por lo q haría todo jsjsjsjs ❤️</p>
+      <button class="next-btn" onclick="nextSection('gallery', 'final')">Siguiente →</button>
+    </section>
+
+    <!-- Final -->
+    <section id="final" class="section">
+      <h1 class="final-msg">Gracias por hacerme feliz mi amorcito❤️,<br>te amo y feliz primer San Valentín juntos</h1>
+      <p class="small-note">quiero verte y darte besitos :v jsjsjsjs te amuuuu❤️</p>
+      <p class="cost-note">Jsjsjs bb me costó hacer esto :v</p>
+      <div class="heart-explosion"></div>
+      <div id="relacion-contador" class="contador">
+        Llevamos juntos desde el 11 de octubre de 2025: <br>
+        <span id="dias">0</span> días, <span id="horas">0</span> horas, <span id="minutos">0</span> minutos
+      </div>
+    </section>
+  </div>
+
+  <!-- Audio -->
+  <audio id="bgMusic" loop>
+    <source src="song.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
